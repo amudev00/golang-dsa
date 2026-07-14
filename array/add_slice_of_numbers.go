@@ -14,8 +14,6 @@ Because 29+999=1028.
 ./add_slice_of_numbers.go:22:21: syntax error: unexpected newline, expected { after for clause
 ./add_slice_of_numbers.go:37:39: syntax error: unexpected ], expected operand
 ./add_slice_of_numbers.go:48:35: syntax error: unexpected {, expected type
-./add_slice_of_numbers.go:49:13: syntax error: unexpected ) after top level declaration
-FAIL	github.com/amu67/me-dsa/array [build failed]
 
 */
 package array 
