@@ -35,7 +35,6 @@ func TestIsExpression (s string )bool {
 		}
 		// Stack len ==0 
 		if len(stack)==0 {
-			fmt.Println("This is a valid expression")
 			return false // many closers*	
 		}
 
